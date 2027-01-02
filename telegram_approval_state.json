@@ -1,5 +1,5 @@
 {
-  "offset": 267990658,
+  "offset": 267990682,
   "pending": {
     "267987063": {
       "chat_id": 1677869966,
@@ -3893,218 +3893,6 @@
         8200
       ],
       "scheduled_approved": true
-    },
-    "267990628": {
-      "chat_id": 1677869966,
-      "text": "حمله به قروه کردستان",
-      "entities": [],
-      "media": null,
-      "channel": "@Khndedoon",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8237,
-      "cleanup_message_ids": [
-        8248,
-        8249,
-        8286
-      ],
-      "preview_message_ids": [
-        8248,
-        8249
-      ]
-    },
-    "267990629": {
-      "chat_id": 1677869966,
-      "text": "انفجار در کرمانشاه",
-      "entities": [],
-      "media": null,
-      "channel": "@Khndedoon",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8238,
-      "cleanup_message_ids": [
-        8250,
-        8251,
-        8285
-      ],
-      "preview_message_ids": [
-        8250,
-        8251
-      ]
-    },
-    "267990630": {
-      "chat_id": 1677869966,
-      "text": "حمله به مقر تیپ نیروی دریایی در کنارک",
-      "entities": [],
-      "media": null,
-      "channel": "@Khndedoon",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8239,
-      "cleanup_message_ids": [
-        8252,
-        8253,
-        8284
-      ],
-      "preview_message_ids": [
-        8252,
-        8253
-      ]
-    },
-    "267990631": {
-      "chat_id": 1677869966,
-      "text": "🚨معدن مس خاتون‌آباد و کارخانه تیتانیوم کهنوج هدف حمله قرار گرفته اند.",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        }
-      ],
-      "media": null,
-      "channel": "@Khndedoon",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8240,
-      "cleanup_message_ids": [
-        8254,
-        8255,
-        8283
-      ],
-      "preview_message_ids": [
-        8254,
-        8255
-      ]
-    },
-    "267990632": {
-      "chat_id": 1677869966,
-      "text": "🚨مقر سپاه در یاسوج مورد حمله قرار گرفت",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        }
-      ],
-      "media": null,
-      "channel": "@Khndedoon",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8241,
-      "cleanup_message_ids": [
-        8256,
-        8257,
-        8282
-      ],
-      "preview_message_ids": [
-        8256,
-        8257
-      ]
-    },
-    "267990633": {
-      "chat_id": 1677869966,
-      "text": "🚨انفجار شدید در بغداد",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        }
-      ],
-      "media": null,
-      "channel": "@NbzeKhabar",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8242,
-      "cleanup_message_ids": [
-        8289,
-        8290
-      ],
-      "preview_message_ids": [
-        8289,
-        8290
-      ]
-    },
-    "267990634": {
-      "chat_id": 1677869966,
-      "text": "🔴سپاه: آمریکا باب حمله به زیرساخت‌های پالایش نفت و پتروشیمی را باز کرد؛ پاسخ در راه است",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "5852753450382659113"
-        }
-      ],
-      "media": null,
-      "channel": "@NimeShabHorror",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8243,
-      "cleanup_message_ids": [
-        8287,
-        8288
-      ],
-      "preview_message_ids": [
-        8287,
-        8288
-      ]
-    },
-    "267990635": {
-      "chat_id": 1677869966,
-      "text": "🚨🚨شبکه عبری کان: امشب دور دوم حملات اسرائیل و آمریکا آغاز می‌شود؛ هدف، ترور مقاماتی است که از حملات شب گذشته جان سالم به در برده‌اند.",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        },
-        {
-          "offset": 2,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        }
-      ],
-      "media": null,
-      "channel": "@NbzeKhabar",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8244,
-      "cleanup_message_ids": [
-        8291,
-        8292
-      ],
-      "preview_message_ids": [
-        8291,
-        8292
-      ]
-    },
-    "267990636": {
-      "chat_id": 1677869966,
-      "text": "🚨🚨کاخ سفید: ایران تنها چند هفته با ساخت کلاهک بمب شیمیایی و بیولوژیکی که قرار بود به تل‌آویو آسیب بزند، فاصله داشت.",
-      "entities": [
-        {
-          "offset": 0,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        },
-        {
-          "offset": 2,
-          "length": 2,
-          "type": "custom_emoji",
-          "custom_emoji_id": "4981142871915627333"
-        }
-      ],
-      "media": null,
-      "channel": "@NbzeKhabar",
-      "source_chat_id": 1677869966,
-      "source_message_id": 8245,
-      "cleanup_message_ids": [
-        8293,
-        8294
-      ],
-      "preview_message_ids": [
-        8293,
-        8294
-      ]
     }
   },
   "edit_mode": {},
@@ -4114,7 +3902,7 @@
       "chat_id": 1677869966,
       "message_id": 2907,
       "delete_at": 1793038198,
-      "retry_after": 1798891995
+      "retry_after": 1798892652
     },
     {
       "chat_id": 1677869966,
@@ -4135,6 +3923,51 @@
       "chat_id": 1677869966,
       "message_id": 8277,
       "delete_at": 1798978309
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8305,
+      "delete_at": 1798978448
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8306,
+      "delete_at": 1798978449
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8307,
+      "delete_at": 1798978450
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8308,
+      "delete_at": 1798978451
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8317,
+      "delete_at": 1798978472
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8318,
+      "delete_at": 1798978474
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8319,
+      "delete_at": 1798978475
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8322,
+      "delete_at": 1798978489
+    },
+    {
+      "chat_id": 1677869966,
+      "message_id": 8323,
+      "delete_at": 1798978490
     }
   ],
   "active_channel": null,
