@@ -1,5 +1,5 @@
 {
-  "offset": 267990548,
+  "offset": 267990549,
   "pending": {
     "267987063": {
       "chat_id": 1677869966,
@@ -2832,6 +2832,187 @@
       "scheduled_at": 1793177227,
       "auto_scheduled": true,
       "preview_message_ids": []
+    },
+    "267990548": {
+      "chat_id": 1677869966,
+      "text": "🇺🇸🇮🇱❌🇮🇷به گزارش تایمز اسرائیل، منابع اسرائیلی می‌گویند حمله گسترده و مشترک آمریکا و اسرائیل به ایران که اکنون در جریان است، در دیدار دونالد ترامپ، رئیس‌جمهوری آمریکا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، در عمارت مارالاگو مورد توافق قرار گرفت.\nبه گفته این منابع، گفت‌وگوها درباره این حمله در دو هفته پیش از آغاز به کار دولت جدید اسرائیل شروع شده بود.\nتوافق نهایی درباره خود حمله در دیدار ۲۲ دسامبر (اول دی) در مارالاگو حاصل شد. در این دیدار همچنین تصمیم گرفته شد تیمی به سرپرستی نیتزان آلون، مشاور امنیت ملی اسرائیل، روی راهبرد این عملیات کار کند.\nبه گفته یکی از منابع، ترامپ و نخست‌وزیر اسرائیل روز گذشته نیز با یکدیگر گفت‌وگو کردند.\nکابینه امنیتی اسرائیل نیز روز گذشته جلسه‌ای طولانی درباره این حمله برگزار کرد و در جریان آن، به نخست‌وزیر و وزیر دفاع اختیار داد تا این عملیات را اجرا کنند.\nاین منابع می‌گویند اهداف جنگ بر توانمندی‌های هسته‌ای و تسلیحات نامتعارف متمرکز است؛ بر اساس این ارزیابی که جمهوری اسلامی روند توسعه این توانمندی‌ها را سرعت بخشیده است.\nپروکسی | پروکسی | پروکسی | پروکسی\nپروکسی | پروکسی | پروکسی | پروکسی\nپروکسی | پروکسی | پروکسی | پروکسی\n🚀 فیلترشکن نت ملی ✅",
+      "entities": [
+        {
+          "offset": 0,
+          "length": 4,
+          "type": "bold"
+        },
+        {
+          "offset": 0,
+          "length": 4,
+          "type": "custom_emoji",
+          "custom_emoji_id": "5954149205810355418"
+        },
+        {
+          "offset": 4,
+          "length": 4,
+          "type": "bold"
+        },
+        {
+          "offset": 4,
+          "length": 4,
+          "type": "custom_emoji",
+          "custom_emoji_id": "5841510815139636406"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "type": "bold"
+        },
+        {
+          "offset": 8,
+          "length": 1,
+          "type": "custom_emoji",
+          "custom_emoji_id": "5080230125371394105"
+        },
+        {
+          "offset": 9,
+          "length": 4,
+          "type": "bold"
+        },
+        {
+          "offset": 9,
+          "length": 4,
+          "type": "custom_emoji",
+          "custom_emoji_id": "5141236918880569253"
+        },
+        {
+          "offset": 13,
+          "length": 234,
+          "type": "bold"
+        },
+        {
+          "offset": 248,
+          "length": 106,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 355,
+          "length": 196,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 552,
+          "length": 86,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 639,
+          "length": 156,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 796,
+          "length": 167,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 964,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 973,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 982,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 991,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 998,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1007,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1016,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1025,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1032,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1041,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1050,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1059,
+          "length": 6,
+          "type": "text_link",
+          "url": "https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+        },
+        {
+          "offset": 1066,
+          "length": 2,
+          "type": "custom_emoji",
+          "custom_emoji_id": "6003847874415173656"
+        },
+        {
+          "offset": 1085,
+          "length": 1,
+          "type": "custom_emoji",
+          "custom_emoji_id": "6034905633336070030"
+        }
+      ],
+      "media": {
+        "type": "photo",
+        "file_id": "AgACAgQAAxkBAAIfj2s4SRbBo2t-9ry_pJ0m_6BGLsmpAALaD2sbFFfMUYkTnW21CzTHAQADAgADdwADPQQ"
+      },
+      "channel": "@NetPlusFa",
+      "source_chat_id": 1677869966,
+      "source_message_id": 8079,
+      "cleanup_message_ids": [
+        8080,
+        8081,
+        8082
+      ],
+      "preview_message_ids": [
+        8080,
+        8081,
+        8082
+      ]
     }
   },
   "edit_mode": {},
@@ -2841,7 +3022,7 @@
       "chat_id": 1677869966,
       "message_id": 2907,
       "delete_at": 1793038198,
-      "retry_after": 1798843171
+      "retry_after": 1798858783
     }
   ],
   "active_channel": null,
